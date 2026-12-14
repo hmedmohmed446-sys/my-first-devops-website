@@ -10,5 +10,35 @@
     <p>Server: Nginx</p>
     <p>Operating System: Ubuntu</p>
     <p><a href="about.html">About this project</a></p>
-</body>
+<section style="max-width:700px; width:calc(100% - 32px); box-sizing:border-box; margin:28px auto; padding:24px 16px; border-radius:16px; background:#e8f1ff; text-align:center; font-family:Arial,sans-serif;">
+    <p style="margin:0 0 12px; color:#334155;">Egypt Local Time</p>
+    <p id="clock-time" style="margin:0; color:#1d4ed8; font-size:clamp(2.2rem,10vw,4rem); font-weight:bold; font-variant-numeric:tabular-nums;">--:--:-- AM</p>
+    <p id="clock-date" style="margin:12px 0 0; color:#334155; font-size:clamp(1rem,4vw,1.2rem);">Loading date...</p>
+</section>
+<script>
+    const timeFormatter = new Intl.DateTimeFormat("en-US", {
+        timeZone: "Africa/Cairo",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: true
+    });
+
+    const dateFormatter = new Intl.DateTimeFormat("en-US", {
+        timeZone: "Africa/Cairo",
+        weekday: "long",
+        year: "numeric",
+        month: "long",
+        day: "numeric"
+    });
+
+    function updateEgyptClock() {
+        const now = new Date();
+        document.getElementById("clock-time").textContent = timeFormatter.format(now);
+        document.getElementById("clock-date").textContent = dateFormatter.format(now);
+    }
+
+    updateEgyptClock();
+    setInterval(updateEgyptClock, 1000);
+</script></body>
 </html>
