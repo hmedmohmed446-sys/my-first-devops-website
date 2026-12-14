@@ -45,7 +45,106 @@
             padding: 20px 14px;
         }
     }
-</style></head>
+</style>sudo docker exec -i myweb sh -c 'cat > /usr/share/nginx/html/index.html' <<'EOF'
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ahmed Mohamed | DevOps</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial;background:#071426;color:white}
+header{padding:25px 8%;display:flex;justify-content:space-between;align-items:center;background:#0c2038;border-bottom:2px solid #078cff}
+.logo{font-size:27px;font-weight:bold;color:#08a5ff}
+nav a{color:white;text-decoration:none;margin:10px;font-size:15px}
+.hero{min-height:480px;padding:110px 10%;background:linear-gradient(120deg,#071426,#103c67);display:flex;align-items:center}
+.hero h1{font-size:clamp(35px,6vw,60px);margin-bottom:15px}
+.hero h1 span{color:#079cff}
+.hero h2{color:#13aaff;font-size:28px;margin-bottom:20px}
+.hero p{font-size:18px;color:#c5d7e9;max-width:650px;line-height:1.8}
+.btn{display:inline-block;margin-top:25px;background:#078cff;padding:14px 30px;border-radius:30px;color:white;text-decoration:none}
+section{padding:70px 8%;text-align:center}
+section h2{font-size:34px;color:#13aaff;margin-bottom:35px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px}
+.card{background:#102943;border:1px solid #174b75;border-radius:16px;padding:35px 20px;transition:.3s}
+.card:hover{transform:translateY(-8px);border-color:#079cff}
+.card h3{font-size:22px;color:#16aaff;margin-bottom:15px}
+.card p{color:#c5d7e9;line-height:1.7}
+.clock{display:inline-block;background:#102943;border:1px solid #078cff;padding:20px 40px;border-radius:15px;font-size:22px;line-height:1.8}
+footer{background:#0c2038;padding:30px;text-align:center;color:#b9cde0}
+footer span{color:#08a5ff}
+@media(max-width:600px){header{flex-direction:column;gap:15px}nav a{margin:5px;font-size:13px}.hero{padding:75px 7%}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Ahmed.Dev</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div>
+<h1>Hello, I'm <span>Ahmed Mohamed</span></h1>
+<h2>Aspiring DevOps Engineer</h2>
+<p>Welcome to my personal portfolio. I'm passionate about Linux, Docker, cloud technologies and automation. Learning by doing and building real-world projects.</p>
+<a href="#projects" class="btn">Explore My Projects</a>
+</div>
+</div>
+
+<section id="about">
+<h2>About Me</h2>
+<p>Technology enthusiast | DevOps Learner | Problem Solver</p>
+<br>
+<div class="clock">
+<div id="date"></div>
+<div id="time"></div>
+</div>
+</section>
+
+<section id="skills">
+<h2>My Skills</h2>
+<div class="cards">
+<div class="card"><h3>🐧 Linux</h3><p>Linux commands and system administration.</p></div>
+<div class="card"><h3>🐳 Docker</h3><p>Containers and application deployment.</p></div>
+<div class="card"><h3>🌐 Nginx</h3><p>Web servers and hosting.</p></div>
+<div class="card"><h3>🔒 Security</h3><p>Learning server and website security.</p></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>My Projects</h2>
+<div class="cards">
+<div class="card"><h3>My First DevOps Project</h3><p>Website deployed using Docker and Nginx.</p></div>
+<div class="card"><h3>Linux Practice</h3><p>Hands-on Linux administration and commands.</p></div>
+<div class="card"><h3>Web Deployment</h3><p>Building and publishing web applications.</p></div>
+</div>
+</section>
+
+<footer>
+<p>Dream Big • Learn Hard • Achieve More</p>
+<p>Made with ❤️ by <span>Ahmed Mohamed</span></p>
+</footer>
+
+<script>
+function updateClock(){
+const now=new Date();
+document.getElementById("date").textContent=now.toLocaleDateString("en-US",{weekday:"long",year:"numeric",month:"long",day:"numeric"});
+document.getElementById("time").textContent=now.toLocaleTimeString("en-US");
+}
+updateClock();
+setInterval(updateClock,1000);
+</script>
+
+</body>
+</html>
+EOF</head>
 <body>
     <h1>My First DevOps Website - Version 4</h1>
     <h2>Updated with Docker and Nginx</h2>
