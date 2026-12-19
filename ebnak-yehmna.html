@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ابنك يهمنا | دليل رعاية الطفل</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+    --green: #176b62;
+    --dark: #193d38;
+    --cream: #f8f5ee;
+    --orange: #d99b66;
+    --muted: #71817c;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Cairo', Tahoma, sans-serif;
+    background: #fff;
+    color: var(--dark);
+    line-height: 1.8;
+}
+
+header {
+    min-height: 85px;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    border-bottom: 1px solid #edf0eb;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+    color: var(--green);
+}
+
+.logo span { color: var(--orange); }
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #52645e;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+nav a:hover { color: var(--green); }
+
+.hero {
+    min-height: 570px;
+    padding: 75px 8%;
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: center;
+    gap: 45px;
+    background: var(--cream);
+}
+
+.tag {
+    color: var(--green);
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 5vw, 57px);
+    line-height: 1.4;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.hero h1 span { color: var(--green); }
+
+.hero p {
+    color: var(--muted);
+    font-size: 17px;
+    max-width: 530px;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: var(--green);
+    color: white;
+    padding: 13px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.hero-image {
+    min-height: 370px;
+    border-radius: 30px;
+    background:
+    linear-gradient(145deg, rgba(23,107,98,.10), rgba(217,155,102,.15)),
+    url('https://images.unsplash.com/photo-1492725764893-90b379c2b6e7?auto=format&fit=crop&w=1000&q=85')
+    center/cover;
+}
+
+.section {
+    padding: 85px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading small {
+    color: var(--orange);
+    font-weight: 800;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    margin: 8px 0;
+}
+
+.section-heading p { color: var(--muted); }
+
+.stages {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.stage {
+    padding: 28px;
+    background: white;
+    border: 1px solid #e9efeb;
+    border-radius: 16px;
+    transition: .25s;
+}
+
+.stage:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px #193d3810;
+}
+
+.stage .number {
+    color: var(--orange);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.stage h3 {
+    color: var(--green);
+    margin: 8px 0;
+    font-size: 20px;
+}
+
+.stage p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.about {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 65px 10%;
+}
+
+.about h2 {
+    font-size: 29px;
+    margin-bottom: 15px;
+}
+
+.about p {
+    color: #d5e2dc;
+    max-width: 700px;
+    margin: auto;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #102e2a;
+    color: #d5e2dc;
+    font-size: 13px;
+}
+
+@media(max-width: 800px) {
+    .hero { grid-template-columns: 1fr; }
+    .hero-image { min-height: 280px; }
+    .stages { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media(max-width: 520px) {
+    header { flex-direction: column; gap: 12px; }
+    nav { gap: 15px; flex-wrap: wrap; justify-content: center; }
+    .stages { grid-template-columns: 1fr; }
+    .section { padding: 60px 6%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ابنك <span>يهمنا</span></div>
+    <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="#stages">مراحل العمر</a>
+        <a href="#about">عن الدليل</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero">
+    <div>
+        <div class="tag">دليل الأسرة لرعاية الطفل</div>
+        <h1>كل مرحلة في حياة طفلك <span>تستحق اهتمامك</span></h1>
+        <p>
+            دليل إرشادي يساعد الأسرة على فهم احتياجات الطفل
+            ومتابعة نموه ورعايته من أول يوم وحتى سن السادسة.
+        </p>
+        <a class="main-btn" href="#stages">اكتشف مراحل النمو</a>
+    </div>
+    <div class="hero-image"></div>
+</section>
+
+<section class="section" id="stages">
+    <div class="section-heading">
+        <small>رحلة النمو</small>
+        <h2>اكتشف عالم طفلك</h2>
+        <p>ست مراحل عمرية، لكل مرحلة احتياجاتها الخاصة.</p>
+    </div>
+
+    <div class="stages">
+
+        <a href="stage-0-1.html" class="stage" style="text-decoration:none;display:block">
+            <div class="number">المرحلة 01</div>
+            <h3>من الولادة إلى سنة</h3>
+            <p>التغذية والرضاعة والنوم والتطعيمات ومتابعة النمو.</p>
+        </a>
+
+        <a href="stage-1-2.html" class="stage" style="text-decoration:none;display:block">
+            <div class="number">المرحلة 02</div>
+            <h3>من سنة إلى سنتين</h3>
+            <p>المشي والكلام والتغذية وبداية الاستقلالية.</p>
+        </a>
+
+        <a href="stage-2-3.html" class="stage" style="text-decoration:none;display:block">
+            <div class="number">المرحلة 03</div>
+            <h3>من سنتين إلى 3 سنوات</h3>
+            <p>اللغة والسلوك واللعب وتطوير المهارات.</p>
+        </a>
+
+        <a href="stage-3-4.html" class="stage" style="text-decoration:none;display:block">
+            <div class="number">المرحلة 04</div>
+            <h3>من 3 إلى 4 سنوات</h3>
+            <p>التواصل والتعلم والعادات الصحية.</p>
+        </a>
+
+        <a href="stage-4-5.html" class="stage" style="text-decoration:none;display:block">
+            <div class="number">المرحلة 05</div>
+            <h3>من 4 إلى 5 سنوات</h3>
+            <p>المهارات الاجتماعية والتفكير والتعلم.</p>
+        </a>
+
+        <a href="stage-5-6.html" class="stage" style="text-decoration:none;display:block">
+            <div class="number">المرحلة 06</div>
+            <h3>من 5 إلى 6 سنوات</h3>
+            <p>الاستقلالية والتطور والاستعداد للمدرسة.</p>
+        </a>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>لأن رعاية طفلك تبدأ بالمعرفة</h2>
+    <p>
+        هدفنا تقديم معلومات إرشادية واضحة للأهل،
+        تساعدهم على فهم مراحل نمو الطفل واتخاذ قرارات
+        واعية بالتعاون مع المختصين.
+    </p>
+</section>
+
+</main>
+
+<footer>
+    ابنك يهمنا © 2026 — دليل إرشادي لرعاية الطفل
+</footer>
+
+</body>
+</html>
